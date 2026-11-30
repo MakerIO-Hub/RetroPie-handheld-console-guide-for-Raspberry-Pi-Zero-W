@@ -6,23 +6,27 @@ This master guide brings together a 2.8" ILI9341 TFT SPI display, a MAX98357A I2
 
 ---
 
-## 🔗 Youtube Links
+## **📺 Related Videos & Guides**
+
+Follow the complete Raspberry Pi Zero W Retro Game Console project:
 
 - 📺 **Part 1 – Full Handheld Build:** [Watch the Full Build & Testing Video](https://youtu.be/bb3McqdNa0c)
 - 📺 **Part 2 – Making It Portable:** [Watch the Portable Power System Build](https://youtu.be/xu1qENdJqgE)
-  
-* 📖 **Portable Power System – Complete Guide:** [View the Portable Upgrade Guide](https://github.com/MakerIO-Hub/Making-a-Raspberry-Pi-Zero-W-Retro-Game-Handheld-Portable/blob/main/README.md)
+- 📺 **Part 3 – RetroPie Setup:** Watch the RetroPie Installation & Game Setup Video
 
----
+### **📖 Project Guides**
 
-### PCB Design & Manufacturing
+- **Part 1 – Full Handheld Build:** [View the Full Handheld Build Guide](https://github.com/MakerIO-Hub/RetroPie-handheld-console-guide-for-Raspberry-Pi-Zero-W)
+- **Part 2 – Making It Portable:** [View the Portable Power System Guide](https://github.com/MakerIO-Hub/Making-a-Raspberry-Pi-Zero-W-Retro-Game-Handheld-Portable)
+- **Part 3 – RetroPie Setup:** [View the RetroPie Installation & Game Setup Guide](https://github.com/MakerIO-Hub/Raspberry-Pi-Zero-W-Retro-Game-Console-RetroPie-Setup)
 
-If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com?from=MakerIO).
+### **PCB Design & Manufacturing**
+
+If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com/?from=MakerIO).
 
 Their professional engineers can turn your schematic into manufacturing-ready PCB files in as little as 3 working days. You can then use the completed PCB files to directly place an order for PCB fabrication or PCBA on JLCPCB.
 
-If you'd like to give this service a try, why not claim a $90 Layout Service coupon first:
-[Claim your $90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
+If you'd like to give this service a try, why not claim a \$90 Layout Service coupon first: [Claim your \$90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
 
 ---
 
