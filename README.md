@@ -6,7 +6,7 @@ This master guide brings together a 2.8" ILI9341 TFT SPI display, a MAX98357A I2
 
 ---
 
-## **📺 Related Videos & Guides**
+## **📺 Youtube Videos & Guides**
 
 Follow the complete Raspberry Pi Zero W Retro Game Console project:
 
@@ -19,6 +19,8 @@ Follow the complete Raspberry Pi Zero W Retro Game Console project:
 - **Part 1 – Full Handheld Build:** [View the Full Handheld Build Guide](https://github.com/MakerIO-Hub/RetroPie-handheld-console-guide-for-Raspberry-Pi-Zero-W)
 - **Part 2 – Making It Portable:** [View the Portable Power System Guide](https://github.com/MakerIO-Hub/Making-a-Raspberry-Pi-Zero-W-Retro-Game-Handheld-Portable)
 - **Part 3 – RetroPie Setup:** [View the RetroPie Installation & Game Setup Guide](https://github.com/MakerIO-Hub/Raspberry-Pi-Zero-W-Retro-Game-Console-RetroPie-Setup)
+
+---
 
 ### **PCB Design & Manufacturing**
 
