@@ -1,4 +1,4 @@
-**Raspberry Pi Zero W RetroPie Handheld Console: End-to-End FULL Guide**
+# **Raspberry Pi Zero W RetroPie Handheld Console: End-to-End FULL Guide**
 
 _Complete Hardware Wiring, Kernel-Level Device Tree Overlays (gpio-keys), ILI9341 SPI Display & MAX98357A I2S Audio Configuration_
 
