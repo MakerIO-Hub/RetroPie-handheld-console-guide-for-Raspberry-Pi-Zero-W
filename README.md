@@ -12,7 +12,7 @@ Follow the complete Raspberry Pi Zero W Retro Game Console project:
 
 - 📺 **Part 1 – Full Handheld Build:** [Watch the Full Build & Testing Video](https://youtu.be/bb3McqdNa0c)
 - 📺 **Part 2 – Making It Portable:** [Watch the Portable Power System Build](https://youtu.be/xu1qENdJqgE)
-- 📺 **Part 3 – RetroPie Setup:** Watch the RetroPie Installation & Game Setup Video
+- 📺 **Part 3 – RetroPie Setup:** [Watch the RetroPie Installation & Game Setup Video](https://youtu.be/Qgqt82NFEl8)
 
 ### **📖 Project Guides**
 
